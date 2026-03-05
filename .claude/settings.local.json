@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.sec.gov)",
+      "WebFetch(domain:pypi.org)",
+      "WebSearch"
+    ]
+  }
+}
